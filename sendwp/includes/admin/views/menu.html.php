@@ -21,6 +21,9 @@ $mismatch = sendwp_secret_mismatch();
 			<input type="hidden" name="client_redirect" value="<?php echo sendwp_get_client_redirect(); ?>">
 			<input type="hidden" name="client_secret" value="<?php echo sendwp_get_client_secret(); ?>">
 			<input type="hidden" name="partner_id" value="<?php echo sendwp_get_client_partner_id(); ?>">
+			<?php foreach (sendwp_install_source_fields() as $sendwp_field => $sendwp_value) { ?>
+			<input type="hidden" name="<?php echo esc_attr($sendwp_field); ?>" value="<?php echo esc_attr($sendwp_value); ?>">
+			<?php } ?>
 			<button type="submit" class="button button-primary">
 				<?php $connected ? _e('Reconnect to SendWP', 'sendwp') : _e('Connect to SendWP', 'sendwp'); ?>
 			</button>
