@@ -5,7 +5,7 @@ Tags: forms, email, transactional
 Requires at least: 5.1
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable Tag: 1.4.12
+Stable Tag: 1.4.13
 License: GPLv2 or later
 
 Say hello to the easy solution to transactional email in WordPress.
@@ -32,6 +32,10 @@ A. No. This plugin only serves to connect you to the SendWP service, so if you d
 
 == Upgrade Notice ==
 
+= 1.4.13 =
+
+* Asks once for a WordPress.org review after your first email sends.
+
 = 1.4.12 =
 
 * Connecting tells SendWP how the plugin was installed.
@@ -45,6 +49,10 @@ A. No. This plugin only serves to connect you to the SendWP service, so if you d
 * Tells you when this site needs to reconnect to SendWP to keep sending.
 
 == Changelog ==
+
+= 1.4.13 =
+
+* After this site's first email goes through SendWP, admins see a one-time note asking for a WordPress.org review. Leave a review or No thanks closes it for good.
 
 = 1.4.12 =
 

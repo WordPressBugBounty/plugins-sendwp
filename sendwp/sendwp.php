@@ -3,7 +3,7 @@
 /**
  * Plugin Name: SendWP
  * Description: The easy solution to transactional email in WordPress.
- * Version: 1.4.12
+ * Version: 1.4.13
  * Requires PHP: 8.2
  */
 
@@ -21,6 +21,7 @@ require_once plugin_dir_path(__FILE__) . 'includes/class.mailer.php';
 require_once plugin_dir_path(__FILE__) . 'includes/functions.php';
 require_once plugin_dir_path(__FILE__) . 'includes/hooks.php';
 require_once plugin_dir_path(__FILE__) . 'includes/install-source.php';
+require_once plugin_dir_path(__FILE__) . 'includes/review-notice.php';
 
 if (is_admin()) {
     require_once plugin_dir_path(__FILE__) . 'includes/admin/load.php';

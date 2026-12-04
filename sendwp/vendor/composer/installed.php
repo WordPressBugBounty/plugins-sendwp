@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'sendwp/sendwp',
-        'pretty_version' => '1.4.12',
-        'version' => '1.4.12.0',
-        'reference' => '5aac9fcc9abecdea0cf9a542af15b6db9637139b',
+        'pretty_version' => '1.4.13',
+        'version' => '1.4.13.0',
+        'reference' => '90d540ac05a8b1e83ae6fe5e22671d52f0a0bb92',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'sendwp/sendwp' => array(
-            'pretty_version' => '1.4.12',
-            'version' => '1.4.12.0',
-            'reference' => '5aac9fcc9abecdea0cf9a542af15b6db9637139b',
+            'pretty_version' => '1.4.13',
+            'version' => '1.4.13.0',
+            'reference' => '90d540ac05a8b1e83ae6fe5e22671d52f0a0bb92',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
